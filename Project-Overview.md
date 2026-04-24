@@ -30,6 +30,12 @@ The app runs on:
   - Favourites ⭐
 - Each category navigates to a dedicated recipe list page
 
+## 📸 Screenshot
+
+<img width="1152" height="738" alt="homePage" src="https://github.com/user-attachments/assets/6054f4ee-ca72-4b28-b144-cb2403cc248c" />
+
+
+
 ---
 
 ### 🍗 Beef / Chicken / Seafood Pages
@@ -40,6 +46,14 @@ The app runs on:
   - Meal name
   - Subtitle (“Tap to view details”)
 - Click card → navigates to Details page
+
+## 📸 Screenshots
+
+<img width="1152" height="735" alt="chickenPage" src="https://github.com/user-attachments/assets/0df4fd01-b5c2-4acf-9d1c-936124c6bd64" />
+
+<img width="1152" height="741" alt="beefPage" src="https://github.com/user-attachments/assets/7aaaa777-ae53-472f-bdca-9111c5c04980" />
+
+<img width="1152" height="736" alt="seafoodPage" src="https://github.com/user-attachments/assets/47d9fd20-d06c-4f98-982f-9f19703dc9af" />
 
 ---
 
@@ -55,6 +69,10 @@ The app runs on:
   - “Removed from favourites 💔”
 - Navigation back to previous category page using router query params
 
+## 📸 Screenshot
+
+<img width="1152" height="740" alt="detailsPage" src="https://github.com/user-attachments/assets/e511ba5e-3281-468e-a955-a37929d9bb98" />
+
 ---
 
 ### ⭐ Favourites Page
@@ -63,6 +81,10 @@ The app runs on:
 - Allows removal of favourites
 - Shows empty state when no favourites exist
 
+## 📸 Screenshot
+
+<img width="1152" height="735" alt="favouritesPage" src="https://github.com/user-attachments/assets/5b8f84b9-71e6-420c-9bf6-0e2a1f3e126d" />
+
 ---
 
 ### ⚙ Settings Page
@@ -70,7 +92,12 @@ The app runs on:
 - Displays device-related details such as model, platform, and OS version  
 - Demonstrates use of a native mobile feature that works on:  
   - 📱 Mobile devices  
-  - 💻 Windows desktop  
+  - 💻 Windows desktop
+
+## 📸 Screenshot
+  
+<img width="1152" height="740" alt="settingsPage" src="https://github.com/user-attachments/assets/0271a80e-1976-49b5-9689-0a94f07b68d7" />
+
 
 ---
 
